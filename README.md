@@ -1,4 +1,4 @@
-# Plagiarism Checker — College Mini Project
+# Plagiarism Checker
 
 A full-stack plagiarism detection app built with the MERN stack.
 
