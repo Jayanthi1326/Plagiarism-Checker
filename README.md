@@ -1,6 +1,6 @@
 # Plagiarism Checker
 
-🔗 **Live Demo : https://plagiarismanalyser.netlify.app/
+🔗 Live Demo : https://plagiarismanalyser.netlify.app/
 
 A full-stack plagiarism detection app built with the MERN stack.
 
